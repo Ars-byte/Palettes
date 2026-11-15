@@ -22,6 +22,6 @@ You are free to use these palettes in your projects, themes and designs.
 
 If you share them, promote them, or include them in something you publish, please give credit. It's what motivates me to keep creating more. One line is enough:
 
-> Palettes by [Ezequiel (ezequielgk)](https://github.com/ezequielgk)
+> Palettes by [Ezequiel (ezequielgk)](https://github.com/ezequielgk) and [Ars-byte](https://github.com/Ars-byte)
 
 Thanks for using them and for supporting independent work!
